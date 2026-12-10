@@ -7,7 +7,7 @@ import Language.Reflection
 Metadata : TTImp -> Type
 Metadata $ IVar _ _ = Name
 Metadata $ IPi _ _ _ _ _ _ = (Count, PiInfo TTImp, Maybe Name)
-Metadata $ ILam _ _ _ _ _ _ = (Count, PiInfo TTImp, Maybe Name)
+Metadata $ ILam _ _ _ _ _ _ = (Maybe Count, PiInfo TTImp, Maybe Name)
 Metadata $ ILet _ _ _ _ _ _ _ = (Count, Name)
 Metadata $ INamedApp _ _ _ _ = Name
 Metadata $ ISearch _ _ = Nat
