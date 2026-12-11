@@ -67,7 +67,7 @@ curry {a} {n} f
         currySyn (S n) a f
           = do x <- genSym $ "x" ++ show n
                body <- currySyn n a `(~(f) . (~(N x) ::))
-               pure $ ILam emptyFC MW ExplicitArg (Just x) a body
+               pure $ ILam emptyFC (Just MW) ExplicitArg (Just x) a body
 
 atomise : TTImp -> Elab Name
 atomise (IVar _ n) = pure n
